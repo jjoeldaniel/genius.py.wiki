@@ -14,4 +14,4 @@ Album(self, album_info)
 | `path` | Album API path |
 | `name` | Album name |
 | `url` | Album URL |
-| `id` | Album ID|
+| `id` | Album ID |
