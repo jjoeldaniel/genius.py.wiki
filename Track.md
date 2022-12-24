@@ -21,6 +21,7 @@ Track(self, track_info)
 | `date` | Track creation date |
 | `lyrics` | Track lyrics |
 | `lyrics_by_line` | List of Track lyrics |
+| `album` | Parent Album object of Track |
 
 ## Functions
 
