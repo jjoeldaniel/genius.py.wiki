@@ -15,3 +15,9 @@ Artist(self, artist_info, tracks_info)
 | `name` | Artist name | 
 | `url` | Artist URL | 
 | `path` | Artist API path | 
+
+## Functions
+
+| Function | Description |
+|--------| -----------|
+| `to_json()` | Prints formatted JSON information |
