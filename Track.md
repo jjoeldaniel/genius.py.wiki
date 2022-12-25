@@ -28,3 +28,4 @@ Track(self, track_info)
 | Function | Description |
 |--------| -----------|
 | `release_date(self)` | Returns the release date of the track as a datetime object |
+| `to_json()` | Prints formatted JSON information |
