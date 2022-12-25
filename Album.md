@@ -19,4 +19,4 @@ Album(self, album_info)
 
 | Function | Description |
 |--------| -----------|
-| `to_json()` | Returns formatted JSON information |
+| `to_json()` | Returns formatted JSON object |
