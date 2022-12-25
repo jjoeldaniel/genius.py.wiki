@@ -50,7 +50,3 @@ To get started...
 [Genius API](https://docs.genius.com)
 
 [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
-
----
-
-Created with 💖 by [*jjoeldaniel*](https://github.com/jjoeldaniel)
