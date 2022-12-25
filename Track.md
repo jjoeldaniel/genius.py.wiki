@@ -22,6 +22,9 @@ Track(self, track_info)
 | `lyrics` | Track lyrics |
 | `lyrics_by_line` | List of Track lyrics |
 | `album` | Parent Album object of Track |
+| `youtube_url` | Track YouTube URL | 
+| `spotify_url` | Track Spotify URL | 
+| `soundcloud_url` | Track SoundCloud URL | 
 
 ## Functions
 
