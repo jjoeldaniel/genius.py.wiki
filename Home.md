@@ -8,7 +8,7 @@
 
 With genius.py, enjoy an easy-to-use interface to interact with [Genius API](https://docs.genius.com)
 
-### Table of Contents
+## Table of Contents
 * [Album](https://github.com/jjoeldaniel/genius.py/wiki/Album)
 * [Artist](https://github.com/jjoeldaniel/genius.py/wiki/Artist)
 * [Genius Builder](https://github.com/jjoeldaniel/genius.py/wiki/Genius-Builder)
