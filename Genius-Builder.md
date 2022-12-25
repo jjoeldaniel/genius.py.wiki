@@ -1,15 +1,13 @@
 ## Constructor
 
 ```python
-GeniusBuilder(self, client_id, client_secret, client_access_token)
+GeniusBuilder(self, client_access_token)
 ```
 
 ## Fields
 
 | Field | Description |
 |--------| -----------|
-| `client_id` | Genius API client ID |
-| `client_secret` | Genius API client secret |
 | `client_access_token` | Genius API client access token |
 
 ## Functions
