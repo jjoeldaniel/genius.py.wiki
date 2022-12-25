@@ -12,6 +12,7 @@ Album(self, album_info)
 | `cover_art_url ` | Cover Art URL |
 | `path` | Album API path |
 | `name` | Album name |
+| `full_title` | Album full title |
 | `url` | Album URL |
 | `id` | Album ID |
 
