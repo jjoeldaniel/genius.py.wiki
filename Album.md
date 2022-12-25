@@ -14,3 +14,9 @@ Album(self, album_info)
 | `name` | Album name |
 | `url` | Album URL |
 | `id` | Album ID |
+
+## Functions
+
+| Function | Description |
+|--------| -----------|
+| `to_json()` | Prints formatted JSON information |
