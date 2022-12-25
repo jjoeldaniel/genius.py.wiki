@@ -20,4 +20,4 @@ Artist(self, artist_info, tracks_info)
 
 | Function | Description |
 |--------| -----------|
-| `to_json()` | Prints formatted JSON information |
+| `to_json()` | Returns formatted JSON information |
