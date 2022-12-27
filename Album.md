@@ -1,5 +1,5 @@
 ## Description
-Album object containing album information. Due to API limitations, Albums are not simply lists of [Track](https://github.com/jjoeldaniel/genius.py/wiki/Track) objects. 
+Album object containing album information. Due to API limitations, Albums do not have access to contained tracks.
 
 Additionally, the available object attributes may vary depending on API path used to access an Album. For example, `name` and `full_title` are mutually exclusive attributes. `name` contains only the Album name, while `full_title` returns the name in the format `Album by Artist`. Depending on the path used, The unavailable attribute will default to the available attribute (ex. name defaults to full_title if name is not present) to avoid AttributeError exceptions.
 
