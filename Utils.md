@@ -2,4 +2,4 @@
 
 | Function | Description |
 |--------| -----------|
-| `format_json(json_object)` | Formats JSON object to be more readable |
+| `retrieve_lyrics(track_url: str)` | Retrieves lyrics for a given song URL |
