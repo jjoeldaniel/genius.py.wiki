@@ -12,5 +12,5 @@ Artist(self, artist_info, tracks_info)
 | `id` | Artist ID | 
 | `name` | Artist name | 
 | `url` | Artist URL | 
-| `path` | Artist API path |
+| `api_path` | Artist API path |
 | `json` | JSON object of `artist_info` |
