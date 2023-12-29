@@ -20,4 +20,4 @@ Album(self, album_info)
 | `full_title` | Album full title |
 | `url` | Album URL |
 | `id` | Album ID |
-| `json` | JSON object of `artist_info` |
+| `json` | JSON object of `album_info` |
