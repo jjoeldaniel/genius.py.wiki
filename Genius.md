@@ -1,7 +1,7 @@
 ## Constructor
 
 ```python
-GeniusBuilder(self, client_access_token)
+Genius(self, client_access_token)
 ```
 
 ## Fields
