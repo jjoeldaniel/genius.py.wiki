@@ -8,27 +8,24 @@ Track(self, track_info)
 
 | Field | Description |
 |--------| -----------|
-| `track_info` | List of JSON Track information |
+| `track_info` | List of Track information |
 | `artist` | Primary artist |
 | `artist_id` | Primary artist ID |
 | `title` | Track title |
-| `path` | Track API path |
-| `title_with-featured` | Track title with featured |
+| `api_path` | Track API path |
 | `full_title` | Track full title |
 | `url` | Track URL |
 | `id` | Track ID|
-| `featured_artists` | List of featured artists |
-| `date` | Track creation date |
+| `release_date` | Track creation date |
 | `lyrics` | Track lyrics |
-| `lyrics_by_line` | List of Track lyrics |
 | `album` | Parent Album object of Track |
 | `youtube_url` | Track YouTube URL | 
 | `spotify_url` | Track Spotify URL | 
 | `soundcloud_url` | Track SoundCloud URL | 
+| `json` | JSON object of `track_info` |
 
 ## Functions
 
 | Function | Description |
 |--------| -----------|
-| `release_date(self)` | Returns the release date of the track as a datetime object |
-| `to_json()` | Returns formatted JSON object |
+| `get_lyrics()` | Retrieves the lyrics of a Track object |
