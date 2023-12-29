@@ -13,16 +13,11 @@ Album(self, album_info)
 
 | Field | Description |
 |--------| -----------|
-| `album_info` | List of JSON Album information |
+| `album_info` | List of Album information |
 | `cover_art_url ` | Cover Art URL |
 | `path` | Album API path |
 | `name` | Album name |
 | `full_title` | Album full title |
 | `url` | Album URL |
 | `id` | Album ID |
-
-## Functions
-
-| Function | Description |
-|--------| -----------|
-| `to_json()` | Returns formatted JSON object |
+| `json` | JSON object of `artist_info` |
