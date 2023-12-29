@@ -9,7 +9,6 @@ Artist(self, artist_info, tracks_info)
 | Field | Description |
 |--------| -----------|
 | `artist_info` | List of Artist information |
-| `tracks` | List of Tracks belonging to Artist | 
 | `id` | Artist ID | 
 | `name` | Artist name | 
 | `url` | Artist URL | 
